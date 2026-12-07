@@ -1,0 +1,14 @@
+{
+  "name": "moneyowed-tencent",
+  "version": "1.0.0",
+  "description": "MONEY OWED with Tencent Hunyuan: a support team's refund and credit requests resolved, with Hunyuan reading and writing and MONEY OWED deciding",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "with-moneyowed": "node scripts/with-moneyowed.mjs",
+    "alone": "node scripts/hunyuan-alone.mjs",
+    "dollars": "node scripts/dollars.mjs"
+  },
+  "dependencies": { "moneyowed": "github:Jennycruzy/moneyowed#build" },
+  "engines": { "node": ">=22" }
+}

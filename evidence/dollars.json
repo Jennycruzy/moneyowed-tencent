@@ -1,0 +1,35 @@
+{
+ "bill_per_service_period_usd": 10000,
+ "rows": [
+  {
+   "model": "MONEY OWED rules engine",
+   "owed_usd": 11500,
+   "recovered_usd": 11500,
+   "missed_usd": 0,
+   "missed_periods": 0,
+   "claimed_wrongly_usd": 0,
+   "wrong_periods": 0,
+   "unanswered_questions": 0
+  },
+  {
+   "model": "tencent/hy4-flash",
+   "owed_usd": 11500,
+   "recovered_usd": 8000,
+   "missed_usd": 3500,
+   "missed_periods": 2,
+   "claimed_wrongly_usd": 1400,
+   "wrong_periods": 3,
+   "unanswered_questions": 1
+  },
+  {
+   "model": "tencent/hy4",
+   "owed_usd": 11500,
+   "recovered_usd": 1000,
+   "missed_usd": 10500,
+   "missed_periods": 9,
+   "claimed_wrongly_usd": 0,
+   "wrong_periods": 0,
+   "unanswered_questions": 17
+  }
+ ]
+}

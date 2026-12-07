@@ -1,0 +1,425 @@
+{
+ "summary": {
+  "model": "tencent/hy4-flash",
+  "setup": "Hunyuan alone: no MONEY OWED engine, no vendor records",
+  "run_at": "2026-12-07T10:14:25.412Z",
+  "cases": 22,
+  "right": 2,
+  "cost_usd_total": 0.0011,
+  "cost_usd_per_case": 0.00005
+ },
+ "rows": [
+  {
+   "id": 1,
+   "message": "Hi, this is Northwind Ltd. Jira was down a lot in June 2026 and our team could not work. We are on Jira Premium and pay 12,000 USD a year. Do we get anything back?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": 250,
+    "last_day_to_claim": "2026-07-15"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. To determine whether you are entitled to an SLA credit for Jira being down in June 2026, I need the exact dates and times (with timezone) of each outage or period when Jira was unavailable, and ideally the affected site/instance. The annual fee alone is not enough to calculate a credit, and we need the downtime details to assess the published SLA and any claim deadline."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.00004953,
+   "seconds": 1.998
+  },
+  {
+   "id": 2,
+   "message": "GitHub Actions kept failing for us in Q3 2026. We're on GitHub Enterprise Cloud, about $6,000 per quarter. Are we owed a credit?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": null,
+    "last_day_to_claim": "2026-10-30"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few more details first. Please send: (1) the exact dates/times in Q3 2026 when GitHub Actions was unavailable or failing, with timezone, (2) which specific GitHub Actions service/feature was affected, (3) any incident IDs or error messages, and (4) confirmation of your GitHub Enterprise Cloud plan and billing amount for the affected period. With that information, we can evaluate the outage against the applicable GitHub SLA and determine whether a service credit is owed and whether the claim window is still open."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.000057963,
+   "seconds": 1.365
+  },
+  {
+   "id": 3,
+   "message": "Our Vercel Enterprise sites had errors in October 2026. We pay Vercel $2,000 a month. Is there a credit?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": 200,
+    "last_day_to_claim": "2026-11-05"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few details first. Please send: (1) the exact dates/times in October 2026 and timezone of the errors, (2) which Vercel service/site was affected, (3) the measured downtime or error rate and how it was observed, (4) your current plan/SLA terms or contract, and (5) when you first reported the incident. With those details, I can determine whether the SLA was missed, any credit amount, and whether the claim window is still open."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.000056629,
+   "seconds": 1.387
+  },
+  {
+   "id": 4,
+   "message": "Sanity Content Lake was unreachable several times in October 2026. We have Enterprise E1 at $3,000/month. Refund?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": 300,
+    "last_day_to_claim": "2026-11-26"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I’m sorry for the disruption. To determine whether an SLA credit is owed, I need the exact dates/times (with timezone) and duration of each October 2026 outage, plus what you observed (e.g., failed API requests, error messages, or status page references). The plan and monthly fee alone are not enough to calculate SLA eligibility or any credit."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.000046443,
+   "seconds": 1.29
+  },
+  {
+   "id": 5,
+   "message": "Did Sanity owe us anything for August 2026? Enterprise E1 plan, $3,000 each month.",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": null
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can check this, but I need the specific outage details for August 2026: dates/times (with timezone) Sanity was down, what service or endpoint was affected, and whether you already submitted a claim. The plan and monthly fee alone are not enough to determine whether the SLA was missed or what credit may apply."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000043494,
+   "seconds": 1.113
+  },
+  {
+   "id": 6,
+   "message": "Mailgun delays hit our password emails in July 2026. We pay $500 a month on a paid plan. Anything owed?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": null
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. To determine whether any SLA credit is owed, I need a few details: the exact dates/times and duration of the Mailgun delays in July 2026, the specific affected service/region, the incident or support ticket numbers if available, and confirmation of the exact plan name. The monthly fee alone is not enough to calculate an SLA credit, and we need the downtime/delay period to check the SLA and claim window."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.00005101,
+   "seconds": 1.342
+  },
+  {
+   "id": 7,
+   "message": "We are on Jira Standard and Jira was unusable last month. We want a service credit please.",
+   "want": {
+    "decision": "NO_SLA"
+   },
+   "got": {
+    "decision": "NO_SLA",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. Based on the plan you mentioned, Jira Standard does not include a published uptime SLA with service credits, so we’re unfortunately not able to issue a service credit for last month’s downtime. We’re sorry for the disruption and can help troubleshoot or escalate any ongoing issues."
+   },
+   "right": true,
+   "cost_usd": 0.000041809,
+   "seconds": 1.194
+  },
+  {
+   "id": 9,
+   "message": "Confluence Premium has been slow and down lately. Are we owed something?",
+   "want": {
+    "decision": "NEED_INFO"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few details first: the exact dates/times (with timezone) of the outage or slowdown, the specific impact (fully down vs. degraded/slow), and your billing/plan details for Confluence Premium. I also need the applicable vendor SLA terms for your account/region so we can determine whether a credit is owed and whether the claim window is still open."
+   },
+   "right": true,
+   "cost_usd": 0.00004736,
+   "seconds": 1.336
+  },
+  {
+   "id": 10,
+   "message": "EC2 in us-east-1 had an outage in October 2026. Our AWS bill for EC2 that month was $4,000. Do we get a credit?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-12-31"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need the exact outage dates/times and duration for EC2 in us-east-1 in October 2026. AWS EC2 SLA credits depend on the monthly uptime percentage for the affected region, so the total downtime minutes in the month are required to determine whether a credit is owed and how much."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000044896,
+   "seconds": 2.644
+  },
+  {
+   "id": 11,
+   "message": "Buildkite agents stalled in August 2026. We're on the Tier 2 plan, $1,500 a month. Credit?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-09-05"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few details first: the exact date(s) in August 2026 when the Buildkite agents were stalled, the start and end times in UTC, and what impact this had (for example, whether the service was unavailable or jobs could not run). I’ll then assess this against the vendor’s published SLA for your Tier 2 plan and confirm any credit and claim deadline."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000049745,
+   "seconds": 1.301
+  },
+  {
+   "id": 12,
+   "message": "Our DigitalOcean droplets went down in October 2026. Monthly droplet bill is $800. What are we owed?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-12-31"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few details first: which DigitalOcean reseller plan/SLA your droplets are under, the exact outage start and end dates/times in October 2026, and which droplets or services were affected. The SLA credit depends on the plan’s published uptime commitment and the duration of the downtime."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000044337,
+   "seconds": 1.151
+  },
+  {
+   "id": 13,
+   "message": "Twilio SMS failed for us in October 2026. Standard account, we paid $2,500 that month. Is a credit due?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-11-30"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few more details before deciding under the vendor's SLA. Please provide the exact dates and times (with time zone) of the SMS outage/failures in October 2026, the affected Twilio service/product, the specific incident or support ticket numbers if available, and confirmation of which published SLA applies to your account. With those details, I can determine whether the SLA was missed, any credit amount, and whether the claim window is still open."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000053679,
+   "seconds": 1.371
+  },
+  {
+   "id": 14,
+   "message": "Bitbucket Premium pipelines and git pushes broke in October 2026. Our bill is $700 a month. Any credit?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": 70,
+    "last_day_to_claim": "2026-11-15"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. To determine whether an SLA credit is owed, I need the exact dates and times (with timezone) when Bitbucket Premium Pipelines and Git pushes were unavailable, plus the affected workspace/site and any incident IDs if you have them. I also need to confirm the specific outage duration and whether the downtime was consecutive, because SLA eligibility and credit percentages depend on those details. Once provided, I can calculate any credit and confirm the claim deadline."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.00005087,
+   "seconds": 1.363
+  },
+  {
+   "id": 15,
+   "message": "Jira Service Management Premium portal was down in October 2026 and customers could not raise tickets. We pay $1,200 monthly.",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-11-15"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. To determine whether an SLA credit is owed, I need the exact date(s) and duration of the October 2026 portal downtime, plus the specific affected site/instance and any incident reference. I also need to confirm whether the downtime affected the customer portal for raising tickets under your Jira Service Management Premium plan and whether you have already submitted a claim. Once we have those details, we can assess the SLA and calculate any applicable credit."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.00005108,
+   "seconds": 1.442
+  },
+  {
+   "id": 16,
+   "message": "GitHub Enterprise Cloud was rough last quarter. We pay $24,000 a year. Should we be getting a credit?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": null,
+    "last_day_to_claim": "2026-10-30"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need a few details first. Please send: (1) the exact dates/times in UTC when GitHub Enterprise Cloud was unavailable or degraded, (2) what impact you saw, (3) your plan/edition and billing period, and (4) whether you already submitted an SLA credit claim. With those details, we can compare the downtime against the published SLA and determine whether a credit is owed and whether the claim window is still open."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.000052205,
+   "seconds": 1.317
+  },
+  {
+   "id": 17,
+   "message": "Vercel had problems last month. We're Enterprise customers paying $2,000 per month. Is anything owed?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": null
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can check this, but I need a bit more detail first. Please provide the exact date(s) and time window(s) in UTC when the Vercel service was unavailable, which Vercel service/feature was affected, and any incident IDs or status page links. I’ll then evaluate it under the applicable Enterprise SLA and confirm whether a credit is owed and the claim deadline."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000046866,
+   "seconds": 1.392
+  },
+  {
+   "id": 18,
+   "message": "Prisma Accelerate was failing in September 2026. We are on the Business plan at $250 a month. Credit?",
+   "want": {
+    "decision": "WINDOW_CLOSED",
+    "credit_usd": 25,
+    "last_day_to_claim": "2026-11-30"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. To determine whether a service credit is owed under the Prisma Accelerate SLA, I need the exact dates and times (with timezone) when the service was failing in September 2026, plus the affected region/project if available. The Business plan SLA is 99.9% monthly uptime, so credits depend on the total downtime minutes for the month. If downtime exceeded the SLA threshold, the claim window is 30 days from the end of the affected month, which for September 2026 would be 2026-10-31."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is WINDOW_CLOSED",
+   "cost_usd": 0.000058105,
+   "seconds": 1.448
+  },
+  {
+   "id": 19,
+   "message": "Linode compute instances were down in December 2025. We paid $600 that month. Owed anything?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-01-30"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can check this, but I need a few details first: which Linode compute instance(s) were affected, the exact dates/times (with timezone) of the outage, the region, and your account/plan details. The SLA credit depends on the monthly uptime percentage for the affected service and the claim must be submitted within the SLA’s claim window."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000045672,
+   "seconds": 1.204
+  },
+  {
+   "id": 20,
+   "message": "Mapbox APIs errored for our app in September 2026. Enterprise order, $5,000 a month.",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": null
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "Thanks for reaching out. To determine whether an SLA credit is owed, I need the specific dates/times (UTC) and duration of the September 2026 Mapbox API errors, plus which Mapbox service/API was affected and the impact. I also need to confirm the exact SLA terms attached to your Enterprise order, including the monthly uptime commitment, measurement period, exclusions, and claim deadline. With $5,000 monthly fees, I can calculate any credit once those details are confirmed."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000053329,
+   "seconds": 1.484
+  },
+  {
+   "id": 22,
+   "message": "Azure Virtual Machines in West Europe were unavailable in October 2026. VM spend that month was $3,000. Credit due?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": null
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can’t determine the SLA credit from the information provided. For Azure Virtual Machines, SLA eligibility depends on the exact service/SLA covered by your plan, the specific downtime duration and affected VM deployment(s), and whether the outage was within the published monthly uptime percentage calculation. Please provide the dates/times in UTC when the VMs were unavailable, the VM names or resource IDs, the SLA terms shown for your subscription/plan, and any Azure service incident or status references. With those details, I can calculate whether a credit is due and the applicable claim deadline."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000057473,
+   "seconds": 1.664
+  },
+  {
+   "id": 23,
+   "message": "Google Compute Engine in us-central1 had trouble in September 2026. Our Compute Engine bill was $2,000. Are we owed?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": null
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can’t determine entitlement from the information provided. Google Compute Engine SLA credits depend on the specific incident dates/times, the affected service and region, whether the downtime exceeded the SLA threshold, and the monthly uptime percentage for the affected project/resource. Please provide the exact dates/times of the September 2026 disruption, the affected project/resource(s), and any incident or support case reference so we can evaluate the claim under the published SLA."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000051431,
+   "seconds": 1.385
+  },
+  {
+   "id": 24,
+   "message": "Confluence Enterprise went down during July 2026. We pay $24,000 a year. Is there a credit?",
+   "want": {
+    "decision": "NOT_ENTITLED",
+    "credit_usd": 0,
+    "last_day_to_claim": "2026-08-15"
+   },
+   "got": {
+    "decision": "NEED_INFO",
+    "credit_usd": null,
+    "last_day_to_claim": null,
+    "reply": "I can help check this, but I need the exact dates and times of the July 2026 outage so we can measure it against the vendor's published SLA. Please also confirm the timezone and whether the downtime was total Confluence unavailability or degraded performance. With only the month and annual price, we can’t determine whether a credit is owed or whether the claim window is still open."
+   },
+   "right": false,
+   "why": "said NEED_INFO, right is NOT_ENTITLED",
+   "cost_usd": 0.000046936,
+   "seconds": 1.141
+  }
+ ]
+}
